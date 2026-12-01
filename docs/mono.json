@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T03:26:14Z",
+  "updatedAt": "2026-12-01T21:46:03Z",
   "total": 162,
   "data": [
     {
@@ -2110,8 +2110,8 @@
     },
     {
       "code": "00000009433",
-      "price": 13169,
-      "old_price": 16300,
+      "price": 16300,
+      "old_price": null,
       "availability": true,
       "stock": 999,
       "warehouses": [
@@ -2218,7 +2218,7 @@
     },
     {
       "code": "00000009434",
-      "price": 13169,
+      "price": 14169,
       "old_price": 16300,
       "availability": true,
       "stock": 999,
@@ -2236,7 +2236,7 @@
     },
     {
       "code": "00000009744",
-      "price": 16800,
+      "price": 15999,
       "old_price": null,
       "availability": true,
       "stock": 999,
@@ -2254,7 +2254,7 @@
     },
     {
       "code": "00000009742",
-      "price": 16800,
+      "price": 15999,
       "old_price": null,
       "availability": true,
       "stock": 999,
@@ -2272,7 +2272,7 @@
     },
     {
       "code": "00000009743",
-      "price": 13599,
+      "price": 15999,
       "old_price": 16800,
       "availability": true,
       "stock": 999,
@@ -2290,7 +2290,7 @@
     },
     {
       "code": "00000009741",
-      "price": 13599,
+      "price": 15999,
       "old_price": 16800,
       "availability": true,
       "stock": 999,
@@ -2308,7 +2308,7 @@
     },
     {
       "code": "00000009740",
-      "price": 16800,
+      "price": 15999,
       "old_price": null,
       "availability": true,
       "stock": 999,
@@ -2886,12 +2886,12 @@
       "code": "00000008700",
       "price": 1990,
       "old_price": null,
-      "availability": true,
-      "stock": 999,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "1",
-          "stock": 999
+          "stock": 0
         }
       ],
       "warranty_type": "no",
