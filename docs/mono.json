@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T02:20:52Z",
+  "updatedAt": "2026-12-09T15:12:19Z",
   "total": 162,
   "data": [
     {
@@ -400,7 +400,7 @@
     },
     {
       "code": "00000007572",
-      "price": 36199,
+      "price": 38000,
       "old_price": null,
       "availability": true,
       "stock": 999,
