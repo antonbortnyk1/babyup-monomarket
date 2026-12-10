@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:12:19Z",
+  "updatedAt": "2026-12-10T05:51:08Z",
   "total": 162,
   "data": [
     {
@@ -2886,12 +2886,12 @@
       "code": "00000008700",
       "price": 1990,
       "old_price": null,
-      "availability": false,
-      "stock": 0,
+      "availability": true,
+      "stock": 999,
       "warehouses": [
         {
           "id": "1",
-          "stock": 0
+          "stock": 999
         }
       ],
       "warranty_type": "no",
