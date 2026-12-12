@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-11T11:18:48Z",
+  "generatedAt": "2026-12-12T04:23:40Z",
   "source": "https://babyup.ua/marketplace-integration/rozetka-feed/ff442a101279a54baa44e63e8da3cec2",
-  "sourceOffers": 162,
-  "exported": 123,
+  "sourceOffers": 164,
+  "exported": 125,
   "skipped": [
     {
       "code": "00000004081",
@@ -710,6 +710,50 @@
         "width",
         "length"
       ]
+    },
+    {
+      "code": "00000010474",
+      "warning": "missing_barcode",
+      "fields": [
+        "barcode"
+      ]
+    },
+    {
+      "code": "00000010474",
+      "warning": "missing_packaging_dimensions",
+      "fields": [
+        "weight",
+        "height",
+        "width",
+        "length"
+      ]
+    },
+    {
+      "code": "00000010474",
+      "warning": "few_characteristics",
+      "details": "0 characteristics found"
+    },
+    {
+      "code": "00000010475",
+      "warning": "missing_barcode",
+      "fields": [
+        "barcode"
+      ]
+    },
+    {
+      "code": "00000010475",
+      "warning": "missing_packaging_dimensions",
+      "fields": [
+        "weight",
+        "height",
+        "width",
+        "length"
+      ]
+    },
+    {
+      "code": "00000010475",
+      "warning": "few_characteristics",
+      "details": "0 characteristics found"
     },
     {
       "code": "00000002963",
