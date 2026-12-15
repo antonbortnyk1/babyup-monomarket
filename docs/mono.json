@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T12:52:06Z",
+  "updatedAt": "2026-12-15T10:28:41Z",
   "total": 164,
   "data": [
     {
@@ -2562,12 +2562,12 @@
       "code": "00000005293",
       "price": 1999,
       "old_price": null,
-      "availability": true,
-      "stock": 999,
+      "availability": false,
+      "stock": 0,
       "warehouses": [
         {
           "id": "1",
-          "stock": 999
+          "stock": 0
         }
       ],
       "warranty_type": "no",

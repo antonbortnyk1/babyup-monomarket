@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-14T12:52:08Z",
+  "generatedAt": "2026-12-15T10:28:43Z",
   "source": "https://babyup.ua/marketplace-integration/rozetka-feed/ff442a101279a54baa44e63e8da3cec2",
   "sourceOffers": 164,
-  "exported": 125,
+  "exported": 124,
   "skipped": [
     {
       "code": "00000004081",
@@ -154,6 +154,10 @@
     },
     {
       "code": "00000005294",
+      "reason": "not_available"
+    },
+    {
+      "code": "00000005293",
       "reason": "not_available"
     },
     {
@@ -1648,23 +1652,6 @@
     },
     {
       "code": "00000005295",
-      "warning": "missing_packaging_dimensions",
-      "fields": [
-        "weight",
-        "height",
-        "width",
-        "length"
-      ]
-    },
-    {
-      "code": "00000005293",
-      "warning": "missing_barcode",
-      "fields": [
-        "barcode"
-      ]
-    },
-    {
-      "code": "00000005293",
       "warning": "missing_packaging_dimensions",
       "fields": [
         "weight",
