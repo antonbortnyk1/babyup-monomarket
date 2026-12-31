@@ -42,6 +42,18 @@ def text(node, name):
 
 def get_days_to_dispatch():
     now = datetime.now(ZoneInfo("Europe/Kyiv"))
+
+    holiday_dispatch = {
+        "2027-01-01": 3,
+        "2027-01-02": 2,
+        "2027-01-03": 1
+    }
+
+    today = now.date().isoformat()
+
+    if today in holiday_dispatch:
+        return holiday_dispatch[today]
+
     weekday = now.weekday()
 
     if weekday == 4:
